@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>关于我 - 游戏策划简历</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family:
+          system-ui,
+          -apple-system,
+          sans-serif;
+      }
+      :root {
+        --bg: #11141b;
+        --card: #1a202c;
+        --primary: #7c3aed;
+        --hover: #8b5cf6;
+        --text: #f3f4f6;
+        --sub: #a1aec0;
+        --border: #272e3b;
+      }
+      body {
+        background-color: var(--bg);
+        color: var(--text);
+        padding: 2rem 10%;
+        line-height: 1.7;
+      }
+      /* 返回导航 */
+      .back-nav {
+        margin-bottom: 2rem;
+      }
+      .back-nav a {
+        color: var(--primary);
+        text-decoration: none;
+        font-size: 1rem;
+      }
+      .back-nav a:hover {
+        color: var(--hover);
+      }
+      /* 头部个人信息 */
+      .header-box {
+        background: var(--card);
+        border-radius: 12px;
+        padding: 2rem;
+        margin-bottom: 3rem;
+        border: 1px solid var(--border);
+      }
+      .header-box h1 {
+        font-size: 2.2rem;
+        margin-bottom: 0.5rem;
+      }
+      .job-tag {
+        color: var(--primary);
+        font-size: 1.1rem;
+        margin-bottom: 1rem;
+      }
+      .contact-line {
+        color: var(--sub);
+        margin-top: 0.8rem;
+      }
+      .contact-line a {
+        color: var(--primary);
+        text-decoration: none;
+      }
+      .resume-download {
+        display: inline-block;
+        margin-top: 1.5rem;
+        padding: 0.7rem 1.6rem;
+        background: var(--primary);
+        color: #fff;
+        border-radius: 6px;
+        text-decoration: none;
+        transition: 0.2s;
+      }
+      .resume-download:hover {
+        background: var(--hover);
+      }
+      /* 通用区块 */
+      .section-title {
+        font-size: 1.5rem;
+        margin: 2.5rem 0 1.2rem;
+        border-left: 4px solid var(--primary);
+        padding-left: 12px;
+      }
+      /* 技能网格 */
+      .skill-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1rem;
+      }
+      .skill-item {
+        background: var(--card);
+        padding: 1rem;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+      }
+      .skill-item h4 {
+        margin-bottom: 0.5rem;
+        color: #fff;
+      }
+      .skill-item p {
+        color: var(--sub);
+        font-size: 0.9rem;
+      }
+      /* 经历卡片 */
+      .exp-card {
+        background: var(--card);
+        padding: 1.5rem;
+        border-radius: 10px;
+        margin-bottom: 1.2rem;
+        border: 1px solid var(--border);
+      }
+      .exp-top {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 0.6rem;
+      }
+      .exp-name {
+        font-weight: 600;
+        font-size: 1.05rem;
+      }
+      .exp-time {
+        color: var(--sub);
+      }
+      .exp-desc {
+        color: var(--sub);
+        margin-top: 0.5rem;
+      }
+      .exp-desc li {
+        margin-left: 1.2rem;
+        margin-bottom: 0.4rem;
+      }
+      /* 底部间距 */
+      footer {
+        margin-top: 5rem;
+        text-align: center;
+        color: var(--sub);
+        font-size: 0.9rem;
+        padding-top: 2rem;
+        border-top: 1px solid var(--border);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="back-nav">
+      <a href="index.html">← 返回作品集首页</a>
+    </div>
+
+    <!-- 个人基础信息 -->
+    <div class="header-box">
+      <h1>杨凤</h1>
+      <div class="job-tag">求职意向：游戏系统策划 / 数值策划</div>
+      <p>
+        2027届数据科学专业，独立完成卡牌塔防Unity
+        Demo全套设计，擅长战斗机制、数值框架、竞品拆解、完整策划文档撰写，熟悉游戏原型落地流程。
+      </p>
+      <div class="contact-line">
+        邮箱：Sqyeo13th@163.com | 意向工作城市：重庆/成都/广州/杭州/上海
+      </div>
+      <a href="./assets/File/游戏策划.pdf" class="resume-download"
+        >下载完整简历PDF</a
+      >
+    </div>
+
+    <!-- 专业技能板块 -->
+    <h2 class="section-title">专业技能栈</h2>
+    <div class="skill-grid">
+      <div class="skill-item">
+        <h4>策划文档</h4>
+        <p>Word策划案、Excel数值配表、流程图、功能需求文档</p>
+      </div>
+      <div class="skill-item">
+        <h4>原型开发</h4>
+        <p>Unity6 WebGL、C#基础、2D卡牌战斗Demo制作</p>
+      </div>
+      <div class="skill-item">
+        <h4>竞品拆解</h4>
+        <p>XMind系统拆解、战斗/养成/商业化模块分析</p>
+      </div>
+      <div class="skill-item">
+        <h4>数据工具</h4>
+        <p>Python Pandas、SQL、基础数据分析、数值平衡测算</p>
+      </div>
+      <div class="skill-item">
+        <h4>辅助工具</h4>
+        <p>Excel透视表、Git静态网站部署</p>
+      </div>
+      <div class="skill-item">
+        <h4>软能力</h4>
+        <p>机制复盘、关卡设计、循环体系搭建、需求梳理</p>
+      </div>
+    </div>
+
+    <!-- 项目经历-->
+    <h2 class="section-title">核心项目经历</h2>
+    <div class="exp-card">
+      <div class="exp-top">
+        <span class="exp-name">2D卡牌塔防 Unity Demo（独立项目）</span>
+        <span class="exp-time">2026.06 - 2026.07</span>
+      </div>
+      <div class="exp-desc">
+        <li>独立完成整套游戏设计：卡牌机制、怪物AI、波次关卡、战斗数值循环</li>
+        <li>撰写完整策划案文档，搭建经济、成长、战斗三大核心系统</li>
+        <li>使用Unity6开发可WebGL网页运行原型,实现毒卡/暴击暴伤特色卡牌效果</li>
+        <li>输出数值表格，完成伤害、费用、怪物血量等多维度平衡调试</li>
+      </div>
+    </div>
+
+    <div class="exp-card">
+      <div class="exp-top">
+        <span class="exp-name">卡牌游戏全系统拆解</span>
+        <span class="exp-time">2026.05</span>
+      </div>
+      <div class="exp-desc">
+        <li>使用XMind梳理竞品完整闭环：战斗流程、角色养成、关卡、留存体系</li>
+        <li>总结竞品设计优劣，提炼可复用的系统设计思路</li>
+        <li>输出拆解文件+高清网图，收录至作品集网站</li>
+      </div>
+    </div>
+
+    <!-- 自我评价 -->
+    <h2 class="section-title">自我评价</h2>
+    <div class="exp-card">
+      <div class="exp-desc">
+        积极求学，踏实能干
+        <br />
+        具备完整从文档到可运行Demo的独立设计能力，擅长梳理复杂游戏系统逻辑；有数据专业基础，对数值平衡、循环设计敏感度较强；持续拆解各类商业游戏积累设计思路，能独立完成策划文档、原型验证、竞品分析全套工作，求职游戏系统/数值策划岗位。
+      </div>
+    </div>
+
+    <footer>作品集网站 · 游戏策划个人求职展示</footer>
+  </body>
+</html>

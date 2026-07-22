@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unity游戏Demo</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: system-ui;
+      }
+      :root {
+        --bg: #11141b;
+        --card: #1a202c;
+        --primary: #7c3aed;
+        --text: #f3f4f6;
+        --sub: #a1aec0;
+      }
+      body {
+        background: var(--bg);
+        color: var(--text);
+        padding: 2rem 10%;
+      }
+      nav {
+        margin-bottom: 2rem;
+      }
+      nav a {
+        color: var(--primary);
+        text-decoration: none;
+      }
+      h1 {
+        margin-bottom: 1rem;
+      }
+      .desc {
+        color: var(--sub);
+        margin-bottom: 2rem;
+        max-width: 900px;
+      }
+      .unity-box {
+        width: 100%;
+        max-width: 1200px;
+        height: 720px;
+        background: #000;
+        border-radius: 8px;
+      }
+      .tip {
+        margin-top: 1rem;
+        color: #fbbf24;
+        font-size: 0.9rem;
+      }
+      .download {
+        margin-top: 2rem;
+      }
+      .download a {
+        color: var(--primary);
+      }
+      .play-btn {
+        display: inline-block;
+        margin: 1rem 0;
+        padding: 0.8rem 1.8rem;
+        background: var(--primary);
+        color: #fff;
+        text-decoration: none;
+        border-radius: 6px;
+      }
+      .play-btn:hover {
+        background: #8b5cf6;
+      }
+    </style>
+  </head>
+  <body>
+    <nav><a href="index.html">← 返回首页</a></nav>
+    <h1>Unity 2D卡牌塔防可玩Demo</h1>
+    <div class="desc">
+      <p>
+        项目职责：系统设计、数值配表、卡牌机制逻辑、关卡制作；引擎版本：Unity6
+      </p>
+      <p>核心机制：怪物波次系统、卡牌消耗循环</p>
+    </div>
+    <p class="tip">
+      提示：本地WebGL资源体积过大无法在线嵌入，可跳转Unity官方平台直接游玩，加载缓慢可下载压缩包本地运行。
+      <br />
+      画面美工仅氛围展示，非作者自身审美，求理解。
+      <br />
+      游戏仅截取部分战斗场景，城堡实时掉血，卡牌需拖拽战斗区域，点击显示卡牌技能；右侧为普攻键，技能键需通关1，3后分批开启
+    </p>
+    <!-- Unity Play跳转按钮 -->
+    <a
+      class="play-btn"
+      href="https://play.unity.com/api/v1/games/game/38504566-726f-464e-938e-8ece37989f1f/build/latest/frame"
+      target="_blank"
+      >前往Unity平台试玩Demo</a
+    >
+    <div class="download">
+      <p>
+        备用下载：<a href="https://pan.baidu.com/s/1Dozvi8OgIwI6Lr7n4y1baQ"
+          >完整压缩包-提取码: 9t3tDemo</a
+        >
+      </p>
+      <p style="margin-top: 12px">
+        本地运行方法：解压后用VS Code Live
+        Server打开文件夹内index.html游玩，推荐电脑Chrome/Edge浏览器
+      </p>
+    </div>
+  </body>
+</html>

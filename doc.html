@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>游戏策划案</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: system-ui;
+      }
+      :root {
+        --bg: #11141b;
+        --card: #1a202c;
+        --primary: #7c3aed;
+        --text: #f3f4f6;
+        --sub: #a1aec0;
+      }
+      body {
+        background: var(--bg);
+        color: var(--text);
+        padding: 2rem 10%;
+      }
+      nav {
+        margin-bottom: 2rem;
+      }
+      nav a {
+        color: var(--primary);
+        text-decoration: none;
+      }
+      h1 {
+        margin-bottom: 1rem;
+      }
+      .desc {
+        color: var(--sub);
+        margin-bottom: 2rem;
+      }
+      .pdf-view {
+        width: 100%;
+        height: 800px;
+      }
+      .down-group {
+        margin-top: 1.5rem;
+        display: flex;
+        gap: 2rem;
+      }
+      .down-group a {
+        color: var(--primary);
+      }
+    </style>
+  </head>
+  <body>
+    <nav><a href="index.html">← 返回首页</a></nav>
+    <h1>全套游戏策划文档</h1>
+    <div class="desc">
+      <p>文档包含：项目概述、核心战斗、卡牌系统、怪物、数值公式、关卡流程</p>
+    </div>
+    <!-- 嵌入PDF预览 -->
+    <embed
+      class="pdf-view"
+      src="./assets/File/暗夜森林.pdf"
+      type="application/pdf"
+    />
+    <div class="down-group">
+      <a href="./assets/File/暗夜森林.docx">下载原始DOCX文件</a>
+      <a href="./assets/File/暗夜森林.pdf">下载PDF文件</a>
+    </div>
+  </body>
+</html>
